@@ -119,6 +119,81 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1001 &198727474
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2458361884917605170, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5032294271005085060, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_Name
+      value: XRO no hands contLoco Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 5987138293307092621, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -5.44
+      objectReference: {fileID: 0}
+    - target: {fileID: 5987138293307092621, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.04
+      objectReference: {fileID: 0}
+    - target: {fileID: 5987138293307092621, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 7.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 5987138293307092621, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.06445541
+      objectReference: {fileID: 0}
+    - target: {fileID: 5987138293307092621, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.00033109306
+      objectReference: {fileID: 0}
+    - target: {fileID: 5987138293307092621, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.9979074
+      objectReference: {fileID: 0}
+    - target: {fileID: 5987138293307092621, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.005126029
+      objectReference: {fileID: 0}
+    - target: {fileID: 5987138293307092621, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -0.589
+      objectReference: {fileID: 0}
+    - target: {fileID: 5987138293307092621, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 172.609
+      objectReference: {fileID: 0}
+    - target: {fileID: 5987138293307092621, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7823203036162933316, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 83bf94dc300acfe44b557cb2559847b1, type: 2}
+    - target: {fileID: 8720945721965286328, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5375552626221524758, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1755589366}
+    - targetCorrespondingSourceObject: {fileID: 8829128587029407576, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1124034441}
+  m_SourcePrefab: {fileID: 100100000, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
 --- !u!1 &278189195
 GameObject:
   m_ObjectHideFlags: 0
@@ -296,7 +371,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4290427491658277342, guid: 5ec148e1bb981e44aa689ec8b7c71581, type: 3}
       propertyPath: m_Name
-      value: XRO hands
+      value: broken XRO hands
+      objectReference: {fileID: 0}
+    - target: {fileID: 4290427491658277342, guid: 5ec148e1bb981e44aa689ec8b7c71581, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -355,6 +434,53 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &1124034438 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8829128587029407576, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+  m_PrefabInstance: {fileID: 198727474}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1124034440 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 7823203036162933316, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+  m_PrefabInstance: {fileID: 198727474}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1124034441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1124034438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4f8f51e921a7f646a48e9ed941fa91e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationController
+  grabAction:
+    m_UseReference: 1
+    m_Action:
+      m_Name: Grab
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: 4b1ea239-313c-4a40-805f-18487c854b82
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Reference: {fileID: -1758520528963094988, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  triggerAction:
+    m_UseReference: 1
+    m_Action:
+      m_Name: Trigger
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: 137501cd-588d-4adb-aeb1-918be0317e1e
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Reference: {fileID: 7904272356298805229, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  myAnimator: {fileID: 1124034440}
 --- !u!1 &1694942896
 GameObject:
   m_ObjectHideFlags: 0
@@ -468,6 +594,53 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1755589363 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5375552626221524758, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+  m_PrefabInstance: {fileID: 198727474}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1755589365 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 856119433965375860, guid: 2b6a3dc0929eadc4493100cc177f7a06, type: 3}
+  m_PrefabInstance: {fileID: 198727474}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1755589366
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1755589363}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4f8f51e921a7f646a48e9ed941fa91e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationController
+  grabAction:
+    m_UseReference: 1
+    m_Action:
+      m_Name: Grab
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: 1058bc55-c5a3-48a7-bfb8-a23f3f3a5c89
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Reference: {fileID: 6558622148059887818, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  triggerAction:
+    m_UseReference: 1
+    m_Action:
+      m_Name: Trigger
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: fbd6f857-f86d-40bb-ba5d-54fe844c9848
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Reference: {fileID: -4289430672226363583, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  myAnimator: {fileID: 1755589365}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -475,3 +648,4 @@ SceneRoots:
   - {fileID: 278189197}
   - {fileID: 1694942900}
   - {fileID: 1111850770}
+  - {fileID: 198727474}

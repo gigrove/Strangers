@@ -147,8 +147,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
   - {fileID: -5527462051397693935}
+  - {fileID: -1263233419451220217}
   - {fileID: -613444997416155873}
   - {fileID: -1633126501300145955}
+  - {fileID: 9054599675473918781}
   - {fileID: 4559191181314290233}
   - {fileID: -4270844622588429825}
   - {fileID: -8402644976537523202}
@@ -174,6 +176,7 @@ MonoBehaviour:
   - {fileID: -4864622238487779231}
   - {fileID: 3226635863237837762}
   - {fileID: -6131540867009115594}
+  - {fileID: -885800212900561860}
   - {fileID: 7123136359487205214}
   - {fileID: 4310387461663248188}
   - {fileID: 7121757740614405429}
@@ -182,15 +185,12 @@ MonoBehaviour:
   - {fileID: 2104559750940923434}
   - {fileID: -1151037409776428761}
   - {fileID: 2271770586404049765}
+  - {fileID: -1999839640501890203}
   - {fileID: 1635018014735043787}
   - {fileID: 513579014372565516}
   - {fileID: -4774887019347804939}
   - {fileID: 5301337130464152438}
   - {fileID: -4211361446380756316}
-  - {fileID: -1263233419451220217}
-  - {fileID: 9054599675473918781}
-  - {fileID: -885800212900561860}
-  - {fileID: -1999839640501890203}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -997,7 +997,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b8f7a7b4a7bf27d4d96b8eb673f5174e, type: 3}
   m_Name: OculusTouchControllerProximityProfile Standalone
   m_EditorClassIdentifier: Oculus.VR::Meta.XR.OculusTouchControllerProximityProfile
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Oculus Touch Controller Proximity Interaction
   version: 0.0.1
   featureIdInternal: com.meta.openxr.feature.input.oculustouch.proximity
@@ -1087,7 +1087,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee92377a8e0c873458b71a94a80f3394, type: 3}
   m_Name: ApiLayersFeature Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.ApiLayersFeature
-  m_enabled: 0
+  m_enabled: 1
   nameUi: API Layers
   version: 1.0.0
   featureIdInternal: com.unity.openxr.feature.apilayers
@@ -1098,7 +1098,16 @@ MonoBehaviour:
   required: 0
   customRuntimeLoaderName: 
   m_ApiLayers:
-    m_Collection: []
+    m_Collection:
+    - m_Json:
+        name: XR_APILAYER_METAX_operator
+        library_path: ./XrApiLayer_METAX_operator.dll
+        api_version: 1.1
+        implementation_version: 1
+        description: API layer that providing agentic interface for OpenXR
+      m_JsonFileName: XrApiLayer_METAX_operator.json
+      m_LibraryArchitecture: 1
+      m_IsEnabled: 1
 --- !u!114 &-1243094028235625034
 MonoBehaviour:
   m_ObjectHideFlags: 0
