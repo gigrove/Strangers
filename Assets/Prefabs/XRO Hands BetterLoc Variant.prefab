@@ -73,6 +73,10 @@ PrefabInstance:
       value: -15
       objectReference: {fileID: 0}
     - target: {fileID: 5333873081366746888, guid: 8a8c390264fb0c84e80bd7b78fd72554, type: 3}
+      propertyPath: m_MoveSpeed
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5333873081366746888, guid: 8a8c390264fb0c84e80bd7b78fd72554, type: 3}
       propertyPath: m_UseGravity
       value: 1
       objectReference: {fileID: 0}
