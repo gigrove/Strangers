@@ -16,19 +16,6 @@ public class SceneSwitcher : MonoBehaviour
             }
             else
             {
-                /*
-                nextScene = SceneManager.GetSceneByName(nextSceneName);
-                if (nextScene == null)
-                {
-                    Debug.LogWarning($"Name {nextSceneName} did not result in a valid scene...");
-                    return;
-                }
-                else
-                {
-                    Debug.Log($"Switching scene to {nextScene.name}...");
-                    SceneManager.SetActiveScene(nextScene);
-                }
-                */
 
                 SceneManager.LoadScene(nextSceneName);
                     
@@ -38,3 +25,5 @@ public class SceneSwitcher : MonoBehaviour
     }
 
 }
+
+

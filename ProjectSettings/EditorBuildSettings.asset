@@ -15,11 +15,11 @@ EditorBuildSettings:
     path: Assets/Scenes/BloodSun.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Scenes/Moonrise.unity
-    guid: b4ec941974b8ddc43bce12e411cc7866
+    path: Assets/Scenes/AMMI Moonrise.unity
+    guid: 3ef33b67db13c0742b0e8659e8417d7b
   - enabled: 1
     path: Assets/Scenes/Outro.unity
-    guid: 6eef19a1b4d179c42a83572472f3f7c7
+    guid: 063dc8acdbbed764493c9a2957bfa4fd
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 5c2840f2d1d8e1247a79ed8f9190215b, type: 2}

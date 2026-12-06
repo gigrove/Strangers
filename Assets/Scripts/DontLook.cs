@@ -44,7 +44,7 @@ public class DontLook : MonoBehaviour
     {
 
         if (doIndicator) 
-            indicator.SetActive(isLookingAway);
+            indicator.SetActive(!isLookingAway);
 
  
         if(timer > timerThreshold)
@@ -113,20 +113,6 @@ public class DontLook : MonoBehaviour
         hapticSource.Play();
         yield return new WaitForSeconds(delay);
         
-        //float deltaAngle = Vector3.Angle(rotationTarget.eulerAngles, pointsTowardsTarget);
-        //int iterations = Mathf.RoundToInt(((Mathf.Deg2Rad * deltaAngle) / maxRadianDelta) + 1);
-        //Debug.Log($"{iterations} needed to look towards target...");
-
-        
-
-        /*
-        for(int i = iterations; i > 0; i--)
-        {
-            Debug.Log($"Iteration {i}.");
-            Vector3 newDirection = Vector3.RotateTowards(rotationTarget.rotation.eulerAngles, pointsTowardsTarget, maxRadianDelta, 1f);
-            rotationTarget.rotation = Quaternion.Euler(newDirection);
-        }
-        */
         rotationTarget.transform.LookAt(gazeTarget);
 
         //yield return new WaitForSeconds(delay);
@@ -171,3 +157,17 @@ public class DontLook : MonoBehaviour
         }
     }
 }
+
+// from SlowlyLookAT
+//float deltaAngle = Vector3.Angle(rotationTarget.eulerAngles, pointsTowardsTarget);
+//int iterations = Mathf.RoundToInt(((Mathf.Deg2Rad * deltaAngle) / maxRadianDelta) + 1);
+//Debug.Log($"{iterations} needed to look towards target...");
+
+/*
+for(int i = iterations; i > 0; i--)
+{
+    Debug.Log($"Iteration {i}.");
+    Vector3 newDirection = Vector3.RotateTowards(rotationTarget.rotation.eulerAngles, pointsTowardsTarget, maxRadianDelta, 1f);
+    rotationTarget.rotation = Quaternion.Euler(newDirection);
+}
+*/
