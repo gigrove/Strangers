@@ -4,7 +4,7 @@ public class PointAt : MonoBehaviour
 {
     public Transform directionReference;
     Transform self;
-    bool stickToOtherObject = false;
+    public bool updatePosition = false;
     public Transform positionReference;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -16,7 +16,7 @@ public class PointAt : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (stickToOtherObject)
+        if (updatePosition)
         {
             if (positionReference == null)
             {

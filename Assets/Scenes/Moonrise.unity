@@ -167,7 +167,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!43 &4781191
 Mesh:
   m_ObjectHideFlags: 0
@@ -928,7 +930,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!1 &28469869
 GameObject:
   m_ObjectHideFlags: 0
@@ -2493,7 +2497,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!1 &80069486
 GameObject:
   m_ObjectHideFlags: 0
@@ -17373,7 +17379,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!43 &276336407
 Mesh:
   m_ObjectHideFlags: 0
@@ -18952,7 +18960,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!1 &328374959
 GameObject:
   m_ObjectHideFlags: 0
@@ -30939,7 +30949,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!43 &601604729
 Mesh:
   m_ObjectHideFlags: 0
@@ -37118,7 +37130,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!43 &689090193
 Mesh:
   m_ObjectHideFlags: 0
@@ -50401,7 +50415,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!1 &874113983
 GameObject:
   m_ObjectHideFlags: 0
@@ -61465,8 +61481,8 @@ Transform:
   m_GameObject: {fileID: 1105104963}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7933532, z: 0.6087616, w: 0}
-  m_LocalPosition: {x: 0, y: -3.4384906, z: 12.53725}
-  m_LocalScale: {x: 0.27, y: 12.850002, z: 0.35000002}
+  m_LocalPosition: {x: 0, y: -13.52, z: 50.16}
+  m_LocalScale: {x: 0.27, y: 51.920437, z: 0.35000002}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1975784279}
@@ -61777,7 +61793,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!1 &1122359797
 GameObject:
   m_ObjectHideFlags: 0
@@ -96482,7 +96500,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!1 &1452464407
 GameObject:
   m_ObjectHideFlags: 0
@@ -118575,7 +118595,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!1 &1718521916
 GameObject:
   m_ObjectHideFlags: 0
@@ -120369,7 +120391,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!1 &1756161320
 GameObject:
   m_ObjectHideFlags: 0
@@ -132339,7 +132363,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!1 &1824698714
 GameObject:
   m_ObjectHideFlags: 0
@@ -132423,7 +132449,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb7ada934d1350d4098fe04a5f12c787, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::headTracker
-  playerHead: {fileID: 1975784279}
+  directionReference: {fileID: 0}
+  updatePosition: 0
+  positionReference: {fileID: 0}
 --- !u!1 &1827831802
 GameObject:
   m_ObjectHideFlags: 0
